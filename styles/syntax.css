@@ -1,0 +1,38 @@
+/* Syntax highlighting for code blocks */
+
+pre {
+    background: linear-gradient(135deg, #f9f7f0 0%, #f5f3ed 100%);
+    color: #1a1a1a;
+}
+
+pre code {
+    color: #1a1a1a;
+}
+
+.hljs-string,
+.hljs-attr {
+    color: #22863a;
+}
+
+.hljs-number,
+.hljs-literal {
+    color: #005cc5;
+}
+
+.hljs-comment {
+    color: #6a737d;
+}
+
+.hljs-keyword,
+.hljs-selector-tag {
+    color: #d73a49;
+}
+
+.hljs-function,
+.hljs-class {
+    color: #6f42c1;
+}
+
+.hljs-attr-name {
+    color: #6f42c1;
+}

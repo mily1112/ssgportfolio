@@ -1,0 +1,23 @@
+{
+    "name": "ssg-portfolio",
+    "version": "1.0.0",
+    "description": "Custom static site generator with portfolio and development documentation",
+    "main": "build.js",
+    "scripts": {
+        "build": "node build.js",
+        "dev": "node build.js --watch",
+        "serve": "node server.js"
+    },
+    "keywords": [
+        "static-site-generator",
+        "portfolio",
+        "blog"
+    ],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "marked": "^11.1.0",
+        "gray-matter": "^4.0.3",
+        "chokidar": "^3.5.3"
+    }
+}

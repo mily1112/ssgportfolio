@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="{description}">
+    <title>{title} - Portfolio</title>
+    <link rel="stylesheet" href="/styles/main.css">
+    <link rel="stylesheet" href="/styles/syntax.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="/" class="logo">Portfolio</a>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/docs">Documentation</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <article class="article">
+            <header class="article-header">
+                <h1>{title}</h1>
+                <time class="article-date">{date}</time>
+            </header>
+
+            <div class="article-layout">
+                <aside class="sidebar">
+                    {toc}
+                </aside>
+
+                <section class="article-content">
+                    {content}
+                </section>
+            </div>
+        </article>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
