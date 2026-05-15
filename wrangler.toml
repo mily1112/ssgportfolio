@@ -1,0 +1,11 @@
+[env.production]
+name = "ssg-portfolio"
+main = "dist"
+compatibility_date = "2026-05-15"
+
+[env.production.build]
+command = "npm run build"
+cwd = "./"
+
+[env.production.build.upload]
+dir = "./dist"
